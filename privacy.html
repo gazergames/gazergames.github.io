@@ -9,8 +9,8 @@
 <body>
 <nav><a href="index.html">StreamClips</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a> <a href="ru/privacy.html">Русский</a></nav>
 <h1>StreamClips Privacy Policy</h1>
-<p class="date">Effective 24 December 2026</p>
-<p>StreamClips is a Mac app that edits your recordings and uploads the results to your YouTube channel. It uses YouTube API Services. This policy explains what data the app uses, where the data stays and how to delete it.</p>
+<p class="date">Effective 27 December 2026</p>
+<p>StreamClips is a Mac app that edits your recordings and uploads the results to your YouTube channel. If you connect them, it also publishes to your Facebook Page and Instagram account and sends drafts to your TikTok account. It uses YouTube API Services. This policy explains what data the app uses, where the data stays and how to delete it.</p>
 <p>In short: your data stays on your Mac, except what is sent to the services listed below. The developer does not receive it.</p>
 <h2>Google and YouTube data the app uses</h2>
 <ul>
@@ -21,14 +21,25 @@
   <li><strong>IDs, state and publication time of the videos the app uploaded</strong>, to follow your schedule and tell you about problems.</li>
 </ul>
 <p>The app uses this data only for the functions listed here.</p>
+<h2 id="meta">Facebook and Instagram data the app uses, only if you connect them</h2>
+<ul>
+  <li><strong>App ID, app secret and Page access keys.</strong> You enter the ID and secret of your own Meta app. When you sign in with Facebook, the app receives a key for each Page you allow. It never sees your Facebook password.</li>
+  <li><strong>IDs and names of the Pages you allow</strong>, and the ID and username of the Instagram account linked to a Page, to show where a video will go.</li>
+  <li><strong>IDs, state and links of the Reels the app published</strong>, to show you the result and not publish a video twice.</li>
+</ul>
+<p>A Reel is published only when you press the button and confirm. The app does not read messages, comments or data about your followers.</p>
+<h2>TikTok data the app uses, only if you connect it</h2>
+<p>The app keeps the sign-in keys, the ID and name of the account and the state of the drafts it sent. You publish the drafts yourself in TikTok.</p>
 <h2>Your videos</h2>
-<p>Source recordings, finished videos, covers and drafts are stored in the folders you choose. The app does not download videos from YouTube: it works with the files you put in these folders. Finished videos and covers are sent to YouTube when they are uploaded to your channel.</p>
+<p>Source recordings, finished videos, covers and drafts are stored in the folders you choose. The app does not download videos from YouTube: it works with the files you put in these folders. Finished videos and covers are sent to YouTube when they are uploaded to your channel. The videos you choose are sent with their text to Facebook, Instagram or TikTok.</p>
 <h2>Where the data is stored</h2>
 <p>Sign-in keys are saved in the macOS Keychain. The other data is stored in the app's folder on your Mac or on the disk you chose. The app's logs stay there too.</p>
-<p>The app talks to Google, YouTube and the AI services only over encrypted connections (HTTPS). The Keychain protects the sign-in keys. The app does not encrypt the files in its folder: to protect them if the Mac or the disk is lost, turn on FileVault or encrypt the disk.</p>
+<p>The app talks to Google, YouTube, Meta, TikTok and the AI services only over encrypted connections (HTTPS). The Keychain protects the sign-in keys. The app does not encrypt the files in its folder: to protect them if the Mac or the disk is lost, turn on FileVault or encrypt the disk.</p>
 <h2>Who receives the data</h2>
 <ul>
   <li><strong>Google and YouTube</strong> receive the requests and uploads needed for the functions above. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies to them.</li>
+  <li><strong>Meta (Facebook and Instagram), only if you connect it,</strong> receives the sign-in, the videos you publish there and their text. The <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> applies.</li>
+  <li><strong>TikTok, only if you connect it,</strong> receives the sign-in and the videos you send as drafts. The <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> applies.</li>
   <li><strong>AI services, only if you connect one.</strong> By default, pictures are recognized on your Mac. If you connect Claude, ChatGPT or Gemini with your own key, the app sends that service still frames from your videos, questions about them with possible game names, and the note you wrote about your channel. It does not send your Google sign-in key or the channel data received from the YouTube API. The privacy policy of the service you chose applies.</li>
   <li><strong>Homebrew</strong> receives an ordinary web request when the app checks for updates of ffmpeg, the video tool. No channel data is sent.</li>
 </ul>
@@ -40,13 +51,14 @@
 <ul>
   <li><strong>Delete a channel's data in the app.</strong> Open Channels, choose the channel and press the delete button on its last card. The app revokes its access at Google and at once deletes the sign-in key, the channel's numbers and titles, the records of its uploads and its lines in the log. You can also delete recordings that an earlier version downloaded from YouTube.</li>
   <li><strong>Revoke access at Google.</strong> You can do this at any time in your <a href="https://security.google.com/settings/security/permissions">Google security settings</a>. The saved key then stops working. To delete the data at once, use the button in the app as well.</li>
+  <li id="meta-deletion"><strong>Delete Facebook and Instagram data.</strong> In the Instagram &amp; Facebook section of the app press Sign out beside the Page: its key, name and linked Instagram account are deleted from your Mac. You can also remove the app in the settings of your Facebook account. The records of published Reels stay on your Mac until you delete the app's folder.</li>
   <li><strong>Delete everything.</strong> Stop the service, delete the app's folder and the folders with your videos, and in Keychain Access delete the items named <code>ai-content-factory.streamclips</code>.</li>
 </ul>
-<p>This does not affect data stored by YouTube: delete videos in YouTube Studio. Your finished videos, drafts and backups you made stay until you delete them. The developer has no copy of your data, so there is nothing to delete on the developer's side. If you write to us, we keep your message only to answer it, and delete it at your request.</p>
+<p>This does not affect data stored by YouTube: delete videos in YouTube Studio. Videos published on Facebook, Instagram or TikTok are deleted there. Your finished videos, drafts and backups you made stay until you delete them. The developer has no copy of your data, so there is nothing to delete on the developer's side. If you write to us, we keep your message only to answer it, and delete it at your request.</p>
 <h2>Changes</h2>
 <p>If the way the app uses data changes, this page and its date will be updated. If the app starts to use Google data in a new way, it will ask for your consent first.</p>
 <h2>Contact</h2>
 <p>For questions, requests and complaints about privacy, write to <a href="mailto:gazer.games1@gmail.com">gazer.games1@gmail.com</a>.</p>
-<footer>Contact: <a href="mailto:gazer.games1@gmail.com">gazer.games1@gmail.com</a>. StreamClips is an independent app. It is not made or endorsed by YouTube or Google.</footer>
+<footer>Contact: <a href="mailto:gazer.games1@gmail.com">gazer.games1@gmail.com</a>. StreamClips is an independent app. It is not made or endorsed by YouTube, Google, Meta or TikTok.</footer>
 </body>
 </html>
